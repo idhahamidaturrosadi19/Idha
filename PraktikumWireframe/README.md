@@ -204,7 +204,7 @@ The app uses an elegant and premium color scheme for coffee & dessert theme:
 
 1. **Clone Repository**
    ```bash
-   https://github.com/aldyrialdy/MyRecyclerViewDicoding/tree/modification
+   https://github.com/idhahamidaturrosadi19/Idha
    cd PraktikumWireframe
    ```
 
