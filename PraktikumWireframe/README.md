@@ -204,7 +204,7 @@ The app uses an elegant and premium color scheme for coffee & dessert theme:
 
 1. **Clone Repository**
    ```bash
-   git clone https://github.com/hilmanmaulana1237/UTS_HilmanMaulana_PAM.git
+   https://github.com/aldyrialdy/MyRecyclerViewDicoding/tree/modification
    cd PraktikumWireframe
    ```
 
@@ -323,9 +323,9 @@ dependencies {
 
 ## 👨‍💻 Developer
 
-- **Name**: Hilman Maulana
-- **Repository**: UTS_HilmanMaulana_PAM
-- **GitHub**: hilmanmaulana1237
+- **Name**: Idha Hamidaturrosadi
+- **Repository**: UTS_Idha Hamidaturrosadi_PAM
+- **GitHub**: idhahamidaturrosadi19
 - **Course**: Mobile Application Programming
 
 ## 📄 Build Status
@@ -347,17 +347,9 @@ dependencies {
 - ✨ Higher price range for premium feel
 - ✨ Refined spacing and padding throughout
 
-## 🙏 Thank You
-
-Thanks to:
-- Mobile Application Programming course instructor
-- Friends who have helped
-- Material Design reference from Google
-
----
 
 **© 2025 Café Delights - Premium Coffee & Desserts**
 
-*Crafted with ❤️ using Kotlin & Material Design*
+*Crafted with using Kotlin & Material Design*
 
 *Build Date: October 31, 2025*
